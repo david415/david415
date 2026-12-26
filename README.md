@@ -43,11 +43,11 @@ Since 2019, when its EU research grant ended, Katzenpost has run on volunteers a
 
 ### Recent releases
 <!-- releases starts -->
+- [sloth v0.0.1+b3-jmet1zyt7q1gv5fpy4ydszdrs6wfxasp1zrtbzr2x435vvxcrs1h](https://github.com/katzenpost/sloth/releases/tag/v0.0.1%2Bb3-jmet1zyt7q1gv5fpy4ydszdrs6wfxasp1zrtbzr2x435vvxcrs1h) sloth 0.0.1 - 2026-12-25
 - [hushphone v0.3.8](https://github.com/katzenpost/hushphone/releases/tag/v0.3.8) - 2026-12-22
 - [katzenpost v0.0.113](https://github.com/katzenpost/katzenpost/releases/tag/v0.0.113) - 2026-11-25
 - [hushphone v0.3.7](https://github.com/katzenpost/hushphone/releases/tag/v0.3.7) - 2026-11-20
 - [hushphone v0.3.6](https://github.com/katzenpost/hushphone/releases/tag/v0.3.6) - 2026-11-19
-- [kno v0.0.1](https://github.com/katzenpost/kno/releases/tag/v0.0.1) - 2026-11-19
 <!-- releases ends -->
 
 </td><td valign="top" width="50%">
